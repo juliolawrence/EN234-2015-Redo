@@ -1,0 +1,9 @@
+        !COMPILER-GENERATED INTERFACE MODULE: Thu Sep 25 18:15:54 2025
+        ! This source file is for reference only and may not completely
+        ! represent the generated interface used by the compiler.
+        MODULE APPLY_COJUGATEGRADIENT_BOUNDARYCONDITIONS__genmod
+          INTERFACE 
+            SUBROUTINE APPLY_COJUGATEGRADIENT_BOUNDARYCONDITIONS
+            END SUBROUTINE APPLY_COJUGATEGRADIENT_BOUNDARYCONDITIONS
+          END INTERFACE 
+        END MODULE APPLY_COJUGATEGRADIENT_BOUNDARYCONDITIONS__genmod

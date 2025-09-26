@@ -1,0 +1,36 @@
+        !COMPILER-GENERATED INTERFACE MODULE: Thu Sep 25 18:15:53 2025
+        ! This source file is for reference only and may not completely
+        ! represent the generated interface used by the compiler.
+        MODULE USER_DISTRIBUTED_LOAD_STATIC__genmod
+          INTERFACE 
+            SUBROUTINE USER_DISTRIBUTED_LOAD_STATIC(LMN,                &
+     &ELEMENT_IDENTIFIER,FACE,DLOAD_PARAMETERS,N_PARAMETERS,N_NODES,    &
+     &NODE_PROPERTY_LIST,N_PROPERTIES,ELEMENT_PROPERTIES,ELEMENT_COORDS,&
+     &LENGTH_COORD_ARRAY,DOF_INCREMENT,DOF_TOTAL,LENGTH_DOF_ARRAY,      &
+     &ELEMENT_STIFFNESS,ELEMENT_RESIDUAL)
+              USE MESH, ONLY :                                          &
+     &          NODE
+              INTEGER(KIND=4), INTENT(IN) :: LENGTH_DOF_ARRAY
+              INTEGER(KIND=4), INTENT(IN) :: LENGTH_COORD_ARRAY
+              INTEGER(KIND=4), INTENT(IN) :: N_PROPERTIES
+              INTEGER(KIND=4), INTENT(IN) :: N_NODES
+              INTEGER(KIND=4), INTENT(IN) :: N_PARAMETERS
+              INTEGER(KIND=4), INTENT(IN) :: LMN
+              INTEGER(KIND=4), INTENT(IN) :: ELEMENT_IDENTIFIER
+              INTEGER(KIND=4), INTENT(IN) :: FACE
+              REAL(KIND=8), INTENT(IN) :: DLOAD_PARAMETERS(N_PARAMETERS)
+              TYPE (NODE), INTENT(IN) :: NODE_PROPERTY_LIST(N_NODES)
+              REAL(KIND=8), INTENT(IN) :: ELEMENT_PROPERTIES(           &
+     &N_PROPERTIES)
+              REAL(KIND=8), INTENT(IN) :: ELEMENT_COORDS(               &
+     &LENGTH_COORD_ARRAY)
+              REAL(KIND=8), INTENT(IN) :: DOF_INCREMENT(LENGTH_DOF_ARRAY&
+     &)
+              REAL(KIND=8), INTENT(IN) :: DOF_TOTAL(LENGTH_DOF_ARRAY)
+              REAL(KIND=8), INTENT(OUT) :: ELEMENT_STIFFNESS(           &
+     &LENGTH_DOF_ARRAY,LENGTH_DOF_ARRAY)
+              REAL(KIND=8), INTENT(OUT) :: ELEMENT_RESIDUAL(            &
+     &LENGTH_DOF_ARRAY)
+            END SUBROUTINE USER_DISTRIBUTED_LOAD_STATIC
+          END INTERFACE 
+        END MODULE USER_DISTRIBUTED_LOAD_STATIC__genmod

@@ -1,0 +1,44 @@
+        !COMPILER-GENERATED INTERFACE MODULE: Thu Jun 27 09:48:03 2024
+        ! This source file is for reference only and may not completely
+        ! represent the generated interface used by the compiler.
+        MODULE EN234FEA_ABAQUS_STATE_PROJECTION__genmod
+          INTERFACE 
+            SUBROUTINE EN234FEA_ABAQUS_STATE_PROJECTION(STATICSTEP,     &
+     &N_PLOT_VARIABLES,PLOT_VARIABLE_NAMES,NODAL_VARIABLES,SVARS,ENERGY,&
+     &NENERGY,NDOFEL,NSVARS,PROPS,NPROPS,COORDS,MCRD,NNODE,U,DU,V,A,    &
+     &JTYPE,TIME,DTIME,KSTEP,KINC,JELEM,PREDEF,NPREDF,JPROPS,NJPROP,    &
+     &PERIOD)
+              INTEGER(KIND=4), INTENT(IN) :: NJPROP
+              INTEGER(KIND=4), INTENT(IN) :: NPREDF
+              INTEGER(KIND=4), INTENT(IN) :: NNODE
+              INTEGER(KIND=4), INTENT(IN) :: MCRD
+              INTEGER(KIND=4), INTENT(IN) :: NPROPS
+              INTEGER(KIND=4), INTENT(IN) :: NSVARS
+              INTEGER(KIND=4), INTENT(IN) :: NDOFEL
+              INTEGER(KIND=4), INTENT(IN) :: NENERGY
+              INTEGER(KIND=4), INTENT(IN) :: N_PLOT_VARIABLES
+              LOGICAL(KIND=4), INTENT(IN) :: STATICSTEP
+              CHARACTER(LEN=100), INTENT(IN) :: PLOT_VARIABLE_NAMES(    &
+     &N_PLOT_VARIABLES)
+              REAL(KIND=8), INTENT(OUT) :: NODAL_VARIABLES(             &
+     &N_PLOT_VARIABLES,NNODE)
+              REAL(KIND=8), INTENT(IN) :: SVARS(NSVARS)
+              REAL(KIND=8), INTENT(IN) :: ENERGY(NENERGY)
+              REAL(KIND=8), INTENT(IN) :: PROPS(NPROPS)
+              REAL(KIND=8), INTENT(IN) :: COORDS(MCRD,NNODE)
+              REAL(KIND=8), INTENT(IN) :: U(NDOFEL)
+              REAL(KIND=8), INTENT(IN) :: DU(NDOFEL)
+              REAL(KIND=8), INTENT(IN) :: V(NDOFEL)
+              REAL(KIND=8), INTENT(IN) :: A(NDOFEL)
+              INTEGER(KIND=4), INTENT(IN) :: JTYPE
+              REAL(KIND=8), INTENT(IN) :: TIME(2)
+              REAL(KIND=8), INTENT(IN) :: DTIME
+              INTEGER(KIND=4), INTENT(IN) :: KSTEP
+              INTEGER(KIND=4), INTENT(IN) :: KINC
+              INTEGER(KIND=4), INTENT(IN) :: JELEM
+              REAL(KIND=8), INTENT(IN) :: PREDEF(2,NPREDF,NNODE)
+              INTEGER(KIND=4), INTENT(IN) :: JPROPS(NJPROP)
+              REAL(KIND=8), INTENT(IN) :: PERIOD
+            END SUBROUTINE EN234FEA_ABAQUS_STATE_PROJECTION
+          END INTERFACE 
+        END MODULE EN234FEA_ABAQUS_STATE_PROJECTION__genmod

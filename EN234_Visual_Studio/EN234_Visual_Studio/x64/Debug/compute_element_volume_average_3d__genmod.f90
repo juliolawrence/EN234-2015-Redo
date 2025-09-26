@@ -1,0 +1,17 @@
+        !COMPILER-GENERATED INTERFACE MODULE: Thu Sep 25 18:15:55 2025
+        ! This source file is for reference only and may not completely
+        ! represent the generated interface used by the compiler.
+        MODULE COMPUTE_ELEMENT_VOLUME_AVERAGE_3D__genmod
+          INTERFACE 
+            SUBROUTINE COMPUTE_ELEMENT_VOLUME_AVERAGE_3D(LMN,           &
+     &VOL_AVERAGED_STRAIN,VOL_AVERAGED_STATE_VARS,LENGTH_OUTPUT_ARRAY,  &
+     &N_STATE_VARS_PER_INTPT)
+              INTEGER(KIND=4), INTENT(IN) :: LENGTH_OUTPUT_ARRAY
+              INTEGER(KIND=4), INTENT(IN) :: LMN
+              REAL(KIND=8), INTENT(OUT) :: VOL_AVERAGED_STRAIN(6)
+              REAL(KIND=8), INTENT(OUT) :: VOL_AVERAGED_STATE_VARS(     &
+     &LENGTH_OUTPUT_ARRAY)
+              INTEGER(KIND=4), INTENT(OUT) :: N_STATE_VARS_PER_INTPT
+            END SUBROUTINE COMPUTE_ELEMENT_VOLUME_AVERAGE_3D
+          END INTERFACE 
+        END MODULE COMPUTE_ELEMENT_VOLUME_AVERAGE_3D__genmod

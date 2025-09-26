@@ -1,0 +1,37 @@
+        !COMPILER-GENERATED INTERFACE MODULE: Thu Sep 25 20:06:31 2025
+        ! This source file is for reference only and may not completely
+        ! represent the generated interface used by the compiler.
+        MODULE USER_ELEMENT_DYNAMIC__genmod
+          INTERFACE 
+            SUBROUTINE USER_ELEMENT_DYNAMIC(LMN,ELEMENT_IDENTIFIER,     &
+     &N_NODES,NODE_PROPERTY_LIST,N_PROPERTIES,ELEMENT_PROPERTIES,       &
+     &ELEMENT_COORDS,LENGTH_COORD_ARRAY,DOF_INCREMENT,DOF_TOTAL,        &
+     &LENGTH_DOF_ARRAY,N_STATE_VARIABLES,INITIAL_STATE_VARIABLES,       &
+     &UPDATED_STATE_VARIABLES,ELEMENT_RESIDUAL,ELEMENT_DELETED)
+              USE MESH, ONLY :                                          &
+     &          NODE
+              INTEGER(KIND=4), INTENT(IN) :: N_STATE_VARIABLES
+              INTEGER(KIND=4), INTENT(IN) :: LENGTH_DOF_ARRAY
+              INTEGER(KIND=4), INTENT(IN) :: LENGTH_COORD_ARRAY
+              INTEGER(KIND=4), INTENT(IN) :: N_PROPERTIES
+              INTEGER(KIND=4), INTENT(IN) :: N_NODES
+              INTEGER(KIND=4), INTENT(IN) :: LMN
+              INTEGER(KIND=4), INTENT(IN) :: ELEMENT_IDENTIFIER
+              TYPE (NODE), INTENT(IN) :: NODE_PROPERTY_LIST(N_NODES)
+              REAL(KIND=8), INTENT(IN) :: ELEMENT_PROPERTIES(           &
+     &N_PROPERTIES)
+              REAL(KIND=8), INTENT(IN) :: ELEMENT_COORDS(               &
+     &LENGTH_COORD_ARRAY)
+              REAL(KIND=8), INTENT(IN) :: DOF_INCREMENT(LENGTH_DOF_ARRAY&
+     &)
+              REAL(KIND=8), INTENT(IN) :: DOF_TOTAL(LENGTH_DOF_ARRAY)
+              REAL(KIND=8), INTENT(IN) :: INITIAL_STATE_VARIABLES(      &
+     &N_STATE_VARIABLES)
+              REAL(KIND=8), INTENT(INOUT) :: UPDATED_STATE_VARIABLES(   &
+     &N_STATE_VARIABLES)
+              REAL(KIND=8), INTENT(OUT) :: ELEMENT_RESIDUAL(            &
+     &LENGTH_DOF_ARRAY)
+              LOGICAL(KIND=4), INTENT(INOUT) :: ELEMENT_DELETED
+            END SUBROUTINE USER_ELEMENT_DYNAMIC
+          END INTERFACE 
+        END MODULE USER_ELEMENT_DYNAMIC__genmod
